@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-06 | [俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)
+
 2026-12-05 | [鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg)
 
 2026-12-04 | [雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg)
