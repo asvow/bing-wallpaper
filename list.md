@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-08 | [北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg)
+
 2026-12-07 | [喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg)
 
 2026-12-06 | [俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)
