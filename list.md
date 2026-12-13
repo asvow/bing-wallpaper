@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-13 | [夕阳下的冰岛马 (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg)
+
 2026-12-12 | [一品红植株 (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg)
 
 2026-12-11 | [喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg)
