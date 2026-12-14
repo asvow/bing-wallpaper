@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-14 | [暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg)
+
 2026-12-13 | [夕阳下的冰岛马 (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg)
 
 2026-12-12 | [一品红植株 (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg)
