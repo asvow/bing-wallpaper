@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-15 | [Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)
+
 2026-12-14 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)
 
 2026-12-13 | [Poinsettia plant (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)
