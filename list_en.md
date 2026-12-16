@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-16 | [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)
+
 2026-12-15 | [Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)
 
 2026-12-14 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)
