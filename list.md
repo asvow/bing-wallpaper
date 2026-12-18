@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-19 | [两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg)
+
 2026-12-18 | [韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg)
 
 2026-12-17 | [第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg)
