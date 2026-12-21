@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-22 | [七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
+
 2026-12-21 | [梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg)
 
 2026-12-20 | [哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg)
