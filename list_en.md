@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-23 | [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg)
+
 2026-12-22 | [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)
 
 2026-12-21 | [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)
