@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-27 | [北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
+
 2026-12-26 | [峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
 
 2026-12-25 | [冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
