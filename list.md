@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-28 | [萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg)
+
 2026-12-27 | [北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
 
 2026-12-26 | [峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
