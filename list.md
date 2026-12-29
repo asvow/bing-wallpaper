@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-30 | [卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg)
+
 2026-12-29 | [巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg)
 
 2026-12-28 | [萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg)
