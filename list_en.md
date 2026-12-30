@@ -1,6 +1,8 @@
 ## Bing Wallpaper
 [中文](list.md) | [English](list_en.md)
 
+2026-12-31 | [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)
+
 2026-12-30 | [Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg)
 
 2026-12-29 | [Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)
